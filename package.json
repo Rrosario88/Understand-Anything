@@ -7,10 +7,10 @@
   "homepage": "https://github.com/Egonex-AI/Understand-Anything#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Egonex-AI/Understand-Anything.git"
+    "url": "git+https://github.com/Rrosario88/Understand-Anything.git"
   },
   "bugs": {
-    "url": "https://github.com/Egonex-AI/Understand-Anything/issues"
+    "url": "https://github.com/Rrosario88/Understand-Anything/issues"
   },
   "keywords": [
     "claude-code",
@@ -29,7 +29,7 @@
   "scripts": {
     "prepare": "pnpm --filter @understand-anything/core build",
     "build": "pnpm -r build",
-    "test": "vitest run",
+    "test": "vitest run && pnpm --filter @understand-anything/core test",
     "dev:dashboard": "pnpm --filter @understand-anything/dashboard dev",
     "lint": "eslint ."
   },
